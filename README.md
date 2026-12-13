@@ -1,4 +1,4 @@
-# Enterprise Help Desk Lab — osTicket
+# Enterprise Help Desk Lab (osTicket)
 
 A self-hosted IT Help Desk environment deployed on Ubuntu Linux, demonstrating practical experience with osTicket installation, Linux server configuration, database administration, IT Service Management (ITSM), ticket management, SLA configuration, incident troubleshooting, and technical documentation.
 
@@ -29,54 +29,21 @@ The project covers the complete help desk workflow, from initial system deployme
 
 ## 🏗️ System Architecture
 
-The project uses a self-hosted web-based help desk architecture:
+### Ticket Lifecycle
 
-```text
-                  END USER
-                     |
-                     |
-             Support Centre Portal
-                     |
-                     |
-              Submit IT Ticket
-                     |
-                     |
-              osTicket System
-                     |
-          +----------+----------+
-          |          |          |
-          |          |          |
-      Departments  Priorities   SLAs
-          |          |          |
-          +----------+----------+
-                     |
-                     |
-              Support Agent
-                     |
-                     |
-             Incident Investigation
-                     |
-                     |
-             Troubleshooting
-                     |
-                     |
-              Ticket Resolution
-                     |
-                     |
-               Ticket Closure
+The diagram below shows how a ticket moves through osTicket — from creation to resolution.
 
+![osTicket Ticket Lifecycle](./screenshots/osticket_ticket_lifecycle.svg)
 
-          UBUNTU LINUX SERVER
-                     |
-          +----------+----------+
-          |                     |
-       Apache                 MariaDB
-       PHP                  osticket_db
-          |                     |
-          +----------+----------+
-                     |
-                osTicket
-```
+---
+
+### Server Stack
+
+The diagram below shows the server components and how they interact.
+
+![osTicket Server Stack](./screenshots/osticket_server_stack.svg)
+
+---
 
 ### Technology Stack
 
